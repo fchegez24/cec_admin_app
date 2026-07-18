@@ -1,0 +1,257 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="SalesReport" targetNamespace="http://tempuri.org/SalesReport.xsd" xmlns:mstns="http://tempuri.org/SalesReport.xsd" xmlns="http://tempuri.org/SalesReport.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="myconnection" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="myconnection (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.myconnection.ConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="SalesReport" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_DataSetName="SalesReport" msprop:Generator_UserDSName="SalesReport">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Sales" msprop:Generator_TableClassName="SalesDataTable" msprop:Generator_TableVarName="tableSales" msprop:Generator_TablePropName="Sales" msprop:Generator_RowDeletingName="SalesRowDeleting" msprop:Generator_RowChangingName="SalesRowChanging" msprop:Generator_RowEvHandlerName="SalesRowChangeEventHandler" msprop:Generator_RowDeletedName="SalesRowDeleted" msprop:Generator_UserTableName="Sales" msprop:Generator_RowChangedName="SalesRowChanged" msprop:Generator_RowEvArgName="SalesRowChangeEvent" msprop:Generator_RowClassName="SalesRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Store" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnStore" msprop:Generator_ColumnPropNameInRow="Store" msprop:Generator_ColumnPropNameInTable="StoreColumn" msprop:Generator_UserColumnName="Store" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="saleQty" msprop:Generator_ColumnVarNameInTable="columnsaleQty" msprop:Generator_ColumnPropNameInRow="saleQty" msprop:Generator_ColumnPropNameInTable="saleQtyColumn" msprop:Generator_UserColumnName="saleQty">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="256" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ItemVat" msprop:Generator_ColumnVarNameInTable="columnItemVat" msprop:Generator_ColumnPropNameInRow="ItemVat" msprop:Generator_ColumnPropNameInTable="ItemVatColumn" msprop:Generator_UserColumnName="ItemVat" type="xs:float" />
+              <xs:element name="ItemDisc" msprop:Generator_ColumnVarNameInTable="columnItemDisc" msprop:Generator_ColumnPropNameInRow="ItemDisc" msprop:Generator_ColumnPropNameInTable="ItemDiscColumn" msprop:Generator_UserColumnName="ItemDisc" type="xs:float" />
+              <xs:element name="ItemTotal" msprop:Generator_ColumnVarNameInTable="columnItemTotal" msprop:Generator_ColumnPropNameInRow="ItemTotal" msprop:Generator_ColumnPropNameInTable="ItemTotalColumn" msprop:Generator_UserColumnName="ItemTotal" type="xs:float" />
+              <xs:element name="Period" msprop:Generator_ColumnVarNameInTable="columnPeriod" msprop:Generator_ColumnPropNameInRow="Period" msprop:Generator_ColumnPropNameInTable="PeriodColumn" msprop:Generator_UserColumnName="Period" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Products" msprop:Generator_TableClassName="ProductsDataTable" msprop:Generator_TableVarName="tableProducts" msprop:Generator_TablePropName="Products" msprop:Generator_RowDeletingName="ProductsRowDeleting" msprop:Generator_RowChangingName="ProductsRowChanging" msprop:Generator_RowEvHandlerName="ProductsRowChangeEventHandler" msprop:Generator_RowDeletedName="ProductsRowDeleted" msprop:Generator_UserTableName="Products" msprop:Generator_RowChangedName="ProductsRowChanged" msprop:Generator_RowEvArgName="ProductsRowChangeEvent" msprop:Generator_RowClassName="ProductsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SKU" msprop:Generator_ColumnVarNameInTable="columnSKU" msprop:Generator_ColumnPropNameInRow="SKU" msprop:Generator_ColumnPropNameInTable="SKUColumn" msprop:Generator_UserColumnName="SKU">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Description" msprop:Generator_ColumnVarNameInTable="columnDescription" msprop:Generator_ColumnPropNameInRow="Description" msprop:Generator_ColumnPropNameInTable="DescriptionColumn" msprop:Generator_UserColumnName="Description">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="256" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Category" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnCategory" msprop:Generator_ColumnPropNameInRow="Category" msprop:Generator_ColumnPropNameInTable="CategoryColumn" msprop:Generator_UserColumnName="Category" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Brand" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnBrand" msprop:Generator_ColumnPropNameInRow="Brand" msprop:Generator_ColumnPropNameInTable="BrandColumn" msprop:Generator_UserColumnName="Brand" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Units" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnUnits" msprop:Generator_ColumnPropNameInRow="Units" msprop:Generator_ColumnPropNameInTable="UnitsColumn" msprop:Generator_UserColumnName="Units" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Store" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnStore" msprop:Generator_ColumnPropNameInRow="Store" msprop:Generator_ColumnPropNameInTable="StoreColumn" msprop:Generator_UserColumnName="Store" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Reorder_x0020_level" msprop:Generator_ColumnVarNameInTable="columnReorder_level" msprop:Generator_ColumnPropNameInRow="Reorder_level" msprop:Generator_ColumnPropNameInTable="Reorder_levelColumn" msprop:Generator_UserColumnName="Reorder level" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Stock" msprop:Generator_TableClassName="StockDataTable" msprop:Generator_TableVarName="tableStock" msprop:Generator_TablePropName="Stock" msprop:Generator_RowDeletingName="StockRowDeleting" msprop:Generator_RowChangingName="StockRowChanging" msprop:Generator_RowEvHandlerName="StockRowChangeEventHandler" msprop:Generator_RowDeletedName="StockRowDeleted" msprop:Generator_UserTableName="Stock" msprop:Generator_RowChangedName="StockRowChanged" msprop:Generator_RowEvArgName="StockRowChangeEvent" msprop:Generator_RowClassName="StockRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="itemDesc" msprop:Generator_ColumnVarNameInTable="columnitemDesc" msprop:Generator_ColumnPropNameInRow="itemDesc" msprop:Generator_ColumnPropNameInTable="itemDescColumn" msprop:Generator_UserColumnName="itemDesc">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="256" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Category" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnCategory" msprop:Generator_ColumnPropNameInRow="Category" msprop:Generator_ColumnPropNameInTable="CategoryColumn" msprop:Generator_UserColumnName="Category" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Brand" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnBrand" msprop:Generator_ColumnPropNameInRow="Brand" msprop:Generator_ColumnPropNameInTable="BrandColumn" msprop:Generator_UserColumnName="Brand" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="stockLevel" msprop:Generator_ColumnVarNameInTable="columnstockLevel" msprop:Generator_ColumnPropNameInRow="stockLevel" msprop:Generator_ColumnPropNameInTable="stockLevelColumn" msprop:Generator_UserColumnName="stockLevel">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Units" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnUnits" msprop:Generator_ColumnPropNameInRow="Units" msprop:Generator_ColumnPropNameInTable="UnitsColumn" msprop:Generator_UserColumnName="Units" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="ReOrder" msprop:Generator_ColumnVarNameInTable="columnReOrder" msprop:Generator_ColumnPropNameInRow="ReOrder" msprop:Generator_ColumnPropNameInTable="ReOrderColumn" msprop:Generator_UserColumnName="ReOrder" type="xs:int" minOccurs="0" />
+              <xs:element name="RetailPrice" msprop:Generator_ColumnVarNameInTable="columnRetailPrice" msprop:Generator_ColumnPropNameInRow="RetailPrice" msprop:Generator_ColumnPropNameInTable="RetailPriceColumn" msprop:Generator_UserColumnName="RetailPrice" type="xs:float" />
+              <xs:element name="wholeSalePrice" msprop:Generator_ColumnVarNameInTable="columnwholeSalePrice" msprop:Generator_ColumnPropNameInRow="wholeSalePrice" msprop:Generator_ColumnPropNameInTable="wholeSalePriceColumn" msprop:Generator_UserColumnName="wholeSalePrice" type="xs:float" />
+              <xs:element name="IsVatable" msprop:Generator_ColumnVarNameInTable="columnIsVatable" msprop:Generator_ColumnPropNameInRow="IsVatable" msprop:Generator_ColumnPropNameInTable="IsVatableColumn" msprop:Generator_UserColumnName="IsVatable" type="xs:int" />
+              <xs:element name="Vat" msprop:Generator_ColumnVarNameInTable="columnVat" msprop:Generator_ColumnPropNameInRow="Vat" msprop:Generator_ColumnPropNameInTable="VatColumn" msprop:Generator_UserColumnName="Vat" type="xs:float" />
+              <xs:element name="discount" msprop:Generator_ColumnVarNameInTable="columndiscount" msprop:Generator_ColumnPropNameInRow="discount" msprop:Generator_ColumnPropNameInTable="discountColumn" msprop:Generator_UserColumnName="discount" type="xs:float" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="StockValue" msprop:Generator_TableClassName="StockValueDataTable" msprop:Generator_TableVarName="tableStockValue" msprop:Generator_TablePropName="StockValue" msprop:Generator_RowDeletingName="StockValueRowDeleting" msprop:Generator_RowChangingName="StockValueRowChanging" msprop:Generator_RowEvHandlerName="StockValueRowChangeEventHandler" msprop:Generator_RowDeletedName="StockValueRowDeleted" msprop:Generator_UserTableName="StockValue" msprop:Generator_RowChangedName="StockValueRowChanged" msprop:Generator_RowEvArgName="StockValueRowChangeEvent" msprop:Generator_RowClassName="StockValueRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Store" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnStore" msprop:Generator_ColumnPropNameInRow="Store" msprop:Generator_ColumnPropNameInTable="StoreColumn" msprop:Generator_UserColumnName="Store" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="itemDesc" msprop:Generator_ColumnVarNameInTable="columnitemDesc" msprop:Generator_ColumnPropNameInRow="itemDesc" msprop:Generator_ColumnPropNameInTable="itemDescColumn" msprop:Generator_UserColumnName="itemDesc">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="256" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Purchase_x0020_Value" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnPurchase_Value" msprop:Generator_ColumnPropNameInRow="Purchase_Value" msprop:Generator_ColumnPropNameInTable="Purchase_ValueColumn" msprop:Generator_UserColumnName="Purchase Value" type="xs:float" minOccurs="0" />
+              <xs:element name="WholeSale_x0020_Value" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnWholeSale_Value" msprop:Generator_ColumnPropNameInRow="WholeSale_Value" msprop:Generator_ColumnPropNameInTable="WholeSale_ValueColumn" msprop:Generator_UserColumnName="WholeSale Value" type="xs:double" minOccurs="0" />
+              <xs:element name="Retail_x0020_VAlue" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnRetail_VAlue" msprop:Generator_ColumnPropNameInRow="Retail_VAlue" msprop:Generator_ColumnPropNameInTable="Retail_VAlueColumn" msprop:Generator_UserColumnName="Retail VAlue" type="xs:double" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="StoreNetWorth" msprop:Generator_TableClassName="StoreNetWorthDataTable" msprop:Generator_TableVarName="tableStoreNetWorth" msprop:Generator_TablePropName="StoreNetWorth" msprop:Generator_RowDeletingName="StoreNetWorthRowDeleting" msprop:Generator_RowChangingName="StoreNetWorthRowChanging" msprop:Generator_RowEvHandlerName="StoreNetWorthRowChangeEventHandler" msprop:Generator_RowDeletedName="StoreNetWorthRowDeleted" msprop:Generator_UserTableName="StoreNetWorth" msprop:Generator_RowChangedName="StoreNetWorthRowChanged" msprop:Generator_RowEvArgName="StoreNetWorthRowChangeEvent" msprop:Generator_RowClassName="StoreNetWorthRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Store" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnStore" msprop:Generator_ColumnPropNameInRow="Store" msprop:Generator_ColumnPropNameInTable="StoreColumn" msprop:Generator_UserColumnName="Store" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Valued_x0020_On" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnValued_On" msprop:Generator_ColumnPropNameInRow="Valued_On" msprop:Generator_ColumnPropNameInTable="Valued_OnColumn" msprop:Generator_UserColumnName="Valued On" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="4000" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Purchase_x0020_Value" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnPurchase_Value" msprop:Generator_ColumnPropNameInRow="Purchase_Value" msprop:Generator_ColumnPropNameInTable="Purchase_ValueColumn" msprop:Generator_UserColumnName="Purchase Value" type="xs:double" minOccurs="0" />
+              <xs:element name="WholeSale_x0020_Value" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnWholeSale_Value" msprop:Generator_ColumnPropNameInRow="WholeSale_Value" msprop:Generator_ColumnPropNameInTable="WholeSale_ValueColumn" msprop:Generator_UserColumnName="WholeSale Value" type="xs:double" minOccurs="0" />
+              <xs:element name="Retail_x0020_VAlue" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnRetail_VAlue" msprop:Generator_ColumnPropNameInRow="Retail_VAlue" msprop:Generator_ColumnPropNameInTable="Retail_VAlueColumn" msprop:Generator_UserColumnName="Retail VAlue" type="xs:double" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Expenses" msprop:Generator_TableClassName="ExpensesDataTable" msprop:Generator_TableVarName="tableExpenses" msprop:Generator_TablePropName="Expenses" msprop:Generator_RowDeletingName="ExpensesRowDeleting" msprop:Generator_RowChangingName="ExpensesRowChanging" msprop:Generator_RowEvHandlerName="ExpensesRowChangeEventHandler" msprop:Generator_RowDeletedName="ExpensesRowDeleted" msprop:Generator_UserTableName="Expenses" msprop:Generator_RowChangedName="ExpensesRowChanged" msprop:Generator_RowEvArgName="ExpensesRowChangeEvent" msprop:Generator_RowClassName="ExpensesRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Code" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnCode" msprop:Generator_ColumnPropNameInRow="Code" msprop:Generator_ColumnPropNameInTable="CodeColumn" msprop:Generator_UserColumnName="Code" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Store" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnStore" msprop:Generator_ColumnPropNameInRow="Store" msprop:Generator_ColumnPropNameInTable="StoreColumn" msprop:Generator_UserColumnName="Store" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Date" msprop:Generator_ColumnVarNameInTable="columnDate" msprop:Generator_ColumnPropNameInRow="_Date" msprop:Generator_ColumnPropNameInTable="DateColumn" msprop:Generator_UserColumnName="Date" type="xs:dateTime" />
+              <xs:element name="Amount" msprop:Generator_ColumnVarNameInTable="columnAmount" msprop:Generator_ColumnPropNameInRow="Amount" msprop:Generator_ColumnPropNameInTable="AmountColumn" msprop:Generator_UserColumnName="Amount" type="xs:float" />
+              <xs:element name="Authorizer" msprop:Generator_ColumnVarNameInTable="columnAuthorizer" msprop:Generator_ColumnPropNameInRow="Authorizer" msprop:Generator_ColumnPropNameInTable="AuthorizerColumn" msprop:Generator_UserColumnName="Authorizer">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="Mode" msprop:Generator_ColumnVarNameInTable="columnMode" msprop:Generator_ColumnPropNameInRow="Mode" msprop:Generator_ColumnPropNameInTable="ModeColumn" msprop:Generator_UserColumnName="Mode">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="CompanyAssets" msprop:Generator_TableClassName="CompanyAssetsDataTable" msprop:Generator_TableVarName="tableCompanyAssets" msprop:Generator_TablePropName="CompanyAssets" msprop:Generator_RowDeletingName="CompanyAssetsRowDeleting" msprop:Generator_RowChangingName="CompanyAssetsRowChanging" msprop:Generator_RowEvHandlerName="CompanyAssetsRowChangeEventHandler" msprop:Generator_RowDeletedName="CompanyAssetsRowDeleted" msprop:Generator_UserTableName="CompanyAssets" msprop:Generator_RowChangedName="CompanyAssetsRowChanged" msprop:Generator_RowEvArgName="CompanyAssetsRowChangeEvent" msprop:Generator_RowClassName="CompanyAssetsRow">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Store" msdata:ReadOnly="true" msprop:Generator_ColumnVarNameInTable="columnStore" msprop:Generator_ColumnPropNameInRow="Store" msprop:Generator_ColumnPropNameInTable="StoreColumn" msprop:Generator_UserColumnName="Store" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="20" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AssestName" msprop:Generator_ColumnVarNameInTable="columnAssestName" msprop:Generator_ColumnPropNameInRow="AssestName" msprop:Generator_ColumnPropNameInTable="AssestNameColumn" msprop:Generator_UserColumnName="AssestName">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AssestDesc" msprop:Generator_ColumnVarNameInTable="columnAssestDesc" msprop:Generator_ColumnPropNameInRow="AssestDesc" msprop:Generator_ColumnPropNameInTable="AssestDescColumn" msprop:Generator_UserColumnName="AssestDesc">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AssestValue" msprop:Generator_ColumnVarNameInTable="columnAssestValue" msprop:Generator_ColumnPropNameInRow="AssestValue" msprop:Generator_ColumnPropNameInTable="AssestValueColumn" msprop:Generator_UserColumnName="AssestValue">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="50" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+              <xs:element name="AssectCount" msprop:Generator_ColumnVarNameInTable="columnAssectCount" msprop:Generator_ColumnPropNameInRow="AssectCount" msprop:Generator_ColumnPropNameInTable="AssectCountColumn" msprop:Generator_UserColumnName="AssectCount" type="xs:int" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
